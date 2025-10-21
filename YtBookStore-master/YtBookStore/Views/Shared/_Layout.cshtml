@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhyTee Book Storage</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="bi bi-book"></i> WhyTee Book Storage</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="/Genre/Add" class="nav-link"><i class="bi bi-tag"></i> Genre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/Author/Add" class="nav-link"><i class="bi bi-person"></i> Author</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="/Publisher/Add" class="nav-link"><i class="bi bi-building"></i> Publisher</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/Book/Add" class="nav-link"><i class="bi bi-book-half"></i> Book</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Image and Content -->
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Left Column: Image and Main Content -->
+            <div class="col-md-6">
+                <div class="container center-image">
+                    <img src="/images/library.png" alt="Book Image" class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Right Column: RenderBody Content -->
+            <div class="col-md-6 d-flex flex-column justify-content-center" style="min-height: 80vh;">
+                <div class="container container-content">
+                    <h1>Welcome to Book Management</h1>
+                    <p>Manage your genres, authors, publishers, and books seamlessly with our easy-to-use system.</p>
+                </div>
+                <div class="container">
+                    @RenderBody()
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer text-center" style="background-color: rgba(0, 0, 0, 1); color: white;">
+        <div>
+            <p>&copy; 2024 Book Management. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+
+
+    <!-- Bootstrap Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
